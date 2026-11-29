@@ -445,26 +445,26 @@
       "bootstrapped": true,
       "consecutive_failures": 0,
       "last_count": 103,
-      "last_success": "2026-11-29T16:29:38+03:00",
+      "last_success": "2026-11-29T16:35:39+03:00",
       "warned": false
     },
     "kariyer_kapisi": {
       "bootstrapped": true,
       "consecutive_failures": 0,
       "last_count": 29,
-      "last_success": "2026-11-29T16:29:38+03:00",
+      "last_success": "2026-11-29T16:35:39+03:00",
       "warned": false
     },
     "yerel_yonetimler": {
       "bootstrapped": true,
       "consecutive_failures": 0,
       "last_count": 12,
-      "last_success": "2026-11-29T16:29:38+03:00",
+      "last_success": "2026-11-29T16:35:39+03:00",
       "warned": false
     }
   },
   "stats": {
-    "scanned": 840,
+    "scanned": 984,
     "sent": 3
   },
   "version": 1
