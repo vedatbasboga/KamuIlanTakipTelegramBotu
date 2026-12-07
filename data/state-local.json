@@ -528,19 +528,21 @@
     "yerel_yonetimler:479458": "2026-12-03T12:00:51+03:00",
     "yerel_yonetimler:479460": "2026-12-04T08:23:09+03:00",
     "yerel_yonetimler:479522": "2026-12-04T17:06:24+03:00",
-    "yerel_yonetimler:479527": "2026-12-05T13:43:12+03:00"
+    "yerel_yonetimler:479527": "2026-12-05T13:43:12+03:00",
+    "yerel_yonetimler:479596": "2026-12-07T22:10:00+03:00",
+    "yerel_yonetimler:479597": "2026-12-07T22:10:00+03:00"
   },
   "sources": {
     "kamuilan_sbb": {
       "bootstrapped": true,
       "consecutive_failures": 0,
       "last_count": 120,
-      "last_success": "2026-12-07T12:23:04+03:00",
+      "last_success": "2026-12-07T22:10:00+03:00",
       "warned": false
     },
     "kariyer_kapisi": {
       "bootstrapped": true,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_count": 35,
       "last_success": "2026-12-07T12:23:04+03:00",
       "warned": false
@@ -549,12 +551,12 @@
       "bootstrapped": true,
       "consecutive_failures": 0,
       "last_count": 12,
-      "last_success": "2026-12-07T12:23:04+03:00",
+      "last_success": "2026-12-07T22:10:00+03:00",
       "warned": false
     }
   },
   "stats": {
-    "scanned": 984,
+    "scanned": 1116,
     "sent": 0
   },
   "version": 1
