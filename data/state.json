@@ -545,19 +545,19 @@
       "bootstrapped": true,
       "consecutive_failures": 0,
       "last_count": 40,
-      "last_success": "2026-12-07T18:02:25+03:00",
+      "last_success": "2026-12-08T07:15:18+03:00",
       "warned": false
     },
     "iskur": {
       "bootstrapped": true,
       "consecutive_failures": 0,
-      "last_count": 40,
-      "last_success": "2026-12-07T18:02:25+03:00",
+      "last_count": 37,
+      "last_success": "2026-12-08T07:15:18+03:00",
       "warned": false
     }
   },
   "stats": {
-    "scanned": 778,
+    "scanned": 855,
     "sent": 4
   },
   "version": 1
