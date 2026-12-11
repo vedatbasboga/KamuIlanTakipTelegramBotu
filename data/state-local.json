@@ -111,6 +111,7 @@
     "kamuilan_sbb:3b9d162760e39c77": "2026-11-20T20:23:24+03:00",
     "kamuilan_sbb:3bb9a4ba75997e33": "2026-11-24T18:00:15+03:00",
     "kamuilan_sbb:3bddaff6e072030b": "2026-11-02T21:07:40+03:00",
+    "kamuilan_sbb:3c2e865a779ec574": "2026-12-12T00:06:15+03:00",
     "kamuilan_sbb:3e3523ced949200b": "2026-10-19T13:51:17+03:00",
     "kamuilan_sbb:3e45596f2b945645": "2026-11-13T00:23:01+03:00",
     "kamuilan_sbb:3f00a35a4b528995": "2026-10-19T13:51:17+03:00",
@@ -147,6 +148,7 @@
     "kamuilan_sbb:500513d648ceac0d": "2026-10-19T13:51:17+03:00",
     "kamuilan_sbb:530c5c3e0e3a9353": "2026-11-05T10:21:38+03:00",
     "kamuilan_sbb:532bac31f7661b03": "2026-11-01T14:23:19+03:00",
+    "kamuilan_sbb:537d98c701ff0e5f": "2026-12-12T00:06:15+03:00",
     "kamuilan_sbb:53d58647397c7c87": "2026-10-20T12:31:47+03:00",
     "kamuilan_sbb:543af672327674f2": "2026-12-03T12:00:51+03:00",
     "kamuilan_sbb:544ea220d2ddcf8c": "2026-11-26T10:20:52+03:00",
@@ -271,6 +273,7 @@
     "kamuilan_sbb:9f29b9c01394a3e6": "2026-11-01T20:16:37+03:00",
     "kamuilan_sbb:9f40777e38c2bf1a": "2026-11-02T21:07:40+03:00",
     "kamuilan_sbb:9f8cae560f071a5b": "2026-10-19T13:51:17+03:00",
+    "kamuilan_sbb:9f8e2fed430527c0": "2026-12-12T00:06:15+03:00",
     "kamuilan_sbb:9fa20796307b09a0": "2026-11-16T16:25:01+03:00",
     "kamuilan_sbb:a10632bd6298a209": "2026-10-19T13:51:17+03:00",
     "kamuilan_sbb:a212350e93b87a52": "2026-10-20T12:31:47+03:00",
@@ -398,6 +401,7 @@
     "kamuilan_sbb:f318f4e5bdbe4522": "2026-12-06T11:37:51+03:00",
     "kamuilan_sbb:f3d9e71075a673c5": "2026-10-19T13:51:17+03:00",
     "kamuilan_sbb:f41f6923a5951ce4": "2026-10-19T13:51:17+03:00",
+    "kamuilan_sbb:f57e1c57cb71990d": "2026-12-12T00:06:15+03:00",
     "kamuilan_sbb:f6cde607e02e1018": "2026-10-19T13:51:17+03:00",
     "kamuilan_sbb:f81f4df05d523eb7": "2026-11-24T05:22:58+03:00",
     "kamuilan_sbb:f8b63f57dc74439f": "2026-12-02T11:59:02+03:00",
@@ -436,6 +440,7 @@
     "kariyer_kapisi:23e7a18e-d4dc-4da0-b402-5048c419dd4f": "2026-11-29T16:29:38+03:00",
     "kariyer_kapisi:26bdd65d-ebb3-4070-b9d4-2b8e46fa4fa4": "2026-11-28T10:58:48+03:00",
     "kariyer_kapisi:26f5b7a7-865c-483f-9045-2f77e5e7fb9d": "2026-11-07T12:48:46+03:00",
+    "kariyer_kapisi:28d3c018-8533-4786-914c-4566328ad160": "2026-12-12T00:06:15+03:00",
     "kariyer_kapisi:292b13a1-7511-4f89-896d-b19f526fcab1": "2026-10-19T13:51:17+03:00",
     "kariyer_kapisi:2b5ee2d8-3958-4fd1-a3cb-219bcb7b536d": "2026-11-13T23:09:50+03:00",
     "kariyer_kapisi:2fcec3f5-8c49-41d2-9ab4-9aead6433459": "2026-10-19T13:55:07+03:00",
@@ -443,11 +448,13 @@
     "kariyer_kapisi:31b4b404-05cb-4298-9460-1ab3b13b33e8": "2026-11-16T10:08:53+03:00",
     "kariyer_kapisi:320d07cc-b5bc-4bab-9541-6c1100def856": "2026-10-19T13:51:17+03:00",
     "kariyer_kapisi:35749108-46fb-4b62-bc89-3700f1525802": "2026-11-02T00:16:57+03:00",
+    "kariyer_kapisi:378b8c4b-4957-4880-98fb-008725c4f164": "2026-12-12T00:06:15+03:00",
     "kariyer_kapisi:39c5ca3c-3571-485b-b226-2ff559360a0a": "2026-11-01T14:23:19+03:00",
     "kariyer_kapisi:39d5a688-3b17-48de-a123-9140f55af29e": "2026-10-19T13:51:17+03:00",
     "kariyer_kapisi:3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9": "2026-12-08T12:08:24+03:00",
     "kariyer_kapisi:3d77e559-3036-4ce5-8131-0d7adae39f48": "2026-11-23T23:39:04+03:00",
     "kariyer_kapisi:41353f9d-7dda-4b65-b2ba-de6bf8e72f54": "2026-11-12T09:24:23+03:00",
+    "kariyer_kapisi:43ffacf3-c573-4469-8108-08b63a69ae6d": "2026-12-12T00:06:15+03:00",
     "kariyer_kapisi:4799e236-0689-457d-bc93-4f3117dd773f": "2026-12-07T12:23:04+03:00",
     "kariyer_kapisi:4850e095-8b16-4aba-9956-555740a41146": "2026-10-19T13:51:17+03:00",
     "kariyer_kapisi:4d1a4aba-67fa-449d-b19d-13b197a770f0": "2026-11-04T16:11:21+03:00",
@@ -578,27 +585,27 @@
     "kamuilan_sbb": {
       "bootstrapped": true,
       "consecutive_failures": 0,
-      "last_count": 115,
-      "last_success": "2026-12-11T11:03:27+03:00",
+      "last_count": 109,
+      "last_success": "2026-12-12T00:06:15+03:00",
       "warned": false
     },
     "kariyer_kapisi": {
       "bootstrapped": true,
       "consecutive_failures": 0,
-      "last_count": 36,
-      "last_success": "2026-12-11T11:03:27+03:00",
+      "last_count": 39,
+      "last_success": "2026-12-12T00:06:15+03:00",
       "warned": false
     },
     "yerel_yonetimler": {
       "bootstrapped": true,
       "consecutive_failures": 0,
       "last_count": 12,
-      "last_success": "2026-12-11T11:03:27+03:00",
+      "last_success": "2026-12-12T00:06:15+03:00",
       "warned": false
     }
   },
   "stats": {
-    "scanned": 2042,
+    "scanned": 2202,
     "sent": 6
   },
   "version": 1
