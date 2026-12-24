@@ -283,6 +283,7 @@
     "kamuilan_sbb:8ee9c91afec5068a": "2026-11-02T00:16:57+03:00",
     "kamuilan_sbb:8eec18feae2d45c2": "2026-10-19T13:51:17+03:00",
     "kamuilan_sbb:8f8973a89b576193": "2026-12-03T12:00:51+03:00",
+    "kamuilan_sbb:8fdc87e244dc58e6": "2026-12-24T14:44:33+03:00",
     "kamuilan_sbb:90e785903bdd4e00": "2026-11-02T21:07:40+03:00",
     "kamuilan_sbb:91060314622cb4d5": "2026-10-19T13:51:17+03:00",
     "kamuilan_sbb:923b1e39a2ab6209": "2026-11-02T00:16:57+03:00",
@@ -339,6 +340,7 @@
     "kamuilan_sbb:a513df57460033bd": "2026-10-19T13:51:17+03:00",
     "kamuilan_sbb:a568b33acc6860f1": "2026-11-01T20:16:37+03:00",
     "kamuilan_sbb:a609aba51f0fd2a6": "2026-12-22T14:49:59+03:00",
+    "kamuilan_sbb:a69f1b7eb05c3531": "2026-12-24T14:44:33+03:00",
     "kamuilan_sbb:a6bbdf434a20a55d": "2026-11-11T12:09:09+03:00",
     "kamuilan_sbb:a7bb94fa5b702d3c": "2026-12-21T13:19:25+03:00",
     "kamuilan_sbb:a806224df173e5a6": "2026-11-23T12:24:25+03:00",
@@ -506,6 +508,7 @@
     "kamuilan_sbb:fd6bd1454163e206": "2026-10-19T13:51:17+03:00",
     "kamuilan_sbb:fd9599e11b7661ee": "2026-10-19T13:51:17+03:00",
     "kamuilan_sbb:fe513d199745e53c": "2026-11-23T12:24:25+03:00",
+    "kariyer_kapisi:00fb26ce-7d8c-49e6-8e0a-27d8e524066d": "2026-12-24T14:44:33+03:00",
     "kariyer_kapisi:01a31fb6-9c44-4e45-9d17-f47f7ed2e8bd": "2026-11-28T10:58:48+03:00",
     "kariyer_kapisi:01e546b7-c1d0-4364-b010-7eea088f49cd": "2026-11-02T21:07:40+03:00",
     "kariyer_kapisi:01f35120-635f-49f9-9d46-3dc18e983087": "2026-12-11T11:03:27+03:00",
@@ -533,6 +536,7 @@
     "kariyer_kapisi:28d3c018-8533-4786-914c-4566328ad160": "2026-12-12T00:06:15+03:00",
     "kariyer_kapisi:292b13a1-7511-4f89-896d-b19f526fcab1": "2026-10-19T13:51:17+03:00",
     "kariyer_kapisi:2b5ee2d8-3958-4fd1-a3cb-219bcb7b536d": "2026-11-13T23:09:50+03:00",
+    "kariyer_kapisi:2f71ddf4-5d58-4620-8349-564d96047364": "2026-12-24T14:44:33+03:00",
     "kariyer_kapisi:2fcec3f5-8c49-41d2-9ab4-9aead6433459": "2026-10-19T13:55:07+03:00",
     "kariyer_kapisi:30316ddf-e3f1-47a3-8bed-5b994ccd26f4": "2026-12-05T13:43:12+03:00",
     "kariyer_kapisi:31b4b404-05cb-4298-9460-1ab3b13b33e8": "2026-11-16T10:08:53+03:00",
@@ -596,6 +600,7 @@
     "kariyer_kapisi:850b21c2-6881-4ecb-bb15-eac61d3e1c15": "2026-12-21T13:19:25+03:00",
     "kariyer_kapisi:877cfe70-3bd5-4c0f-93e4-64da34f001f5": "2026-11-07T12:48:46+03:00",
     "kariyer_kapisi:8892720e-d38e-46f8-994e-138c6d4b7d81": "2026-11-16T10:08:53+03:00",
+    "kariyer_kapisi:88db3d6e-8827-4688-aa8d-332879fe9549": "2026-12-24T14:44:33+03:00",
     "kariyer_kapisi:8949b5ba-6f26-4db5-add9-926544b07209": "2026-12-21T13:19:25+03:00",
     "kariyer_kapisi:89781649-6080-4021-9739-f8ba3d875cd0": "2026-10-19T21:49:52+03:00",
     "kariyer_kapisi:8b27a0d4-9c23-4999-92f2-90964dfa52f2": "2026-12-03T12:00:51+03:00",
@@ -724,27 +729,27 @@
     "kamuilan_sbb": {
       "bootstrapped": true,
       "consecutive_failures": 0,
-      "last_count": 120,
-      "last_success": "2026-12-24T02:16:44+03:00",
+      "last_count": 122,
+      "last_success": "2026-12-24T14:44:33+03:00",
       "warned": false
     },
     "kariyer_kapisi": {
       "bootstrapped": true,
       "consecutive_failures": 0,
-      "last_count": 53,
-      "last_success": "2026-12-24T02:16:44+03:00",
+      "last_count": 56,
+      "last_success": "2026-12-24T14:44:33+03:00",
       "warned": false
     },
     "yerel_yonetimler": {
       "bootstrapped": true,
       "consecutive_failures": 0,
       "last_count": 12,
-      "last_success": "2026-12-24T02:16:44+03:00",
+      "last_success": "2026-12-24T14:44:33+03:00",
       "warned": false
     }
   },
   "stats": {
-    "scanned": 1501,
+    "scanned": 1691,
     "sent": 12
   },
   "version": 1
